@@ -1,4 +1,4 @@
-Welcome to the appMobilMatrixPlay wiki!
+# SECCIÓ DE LOOK & FEEL
 
 Color de fons: #dae8fc
 
